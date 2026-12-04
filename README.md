@@ -12,9 +12,10 @@ This GitHub is the technical side: test automation, CI/CD, and machine learning 
 
 | Project | What it shows |
 |---|---|
-| [Playwright Test Automation](https://github.com/maxmaxim6/playwright-login-project) | E2E test framework (Page Object Model, fixtures, data-driven tests) running in Docker and GitHub Actions CI |
-| [Encrypted Traffic Fingerprinting](https://github.com/maxmaxim6/BOA_Project) | Identifying browser, OS and application from encrypted traffic with deep learning — 98.3% accuracy (team of 2) |
-| [Malware Traffic Detection](https://github.com/maxmaxim6/-Methods-for-detecting-cyber-attacks--Task1) | Cisco 2021 Challenge — Random Forest detects malware flows with 98.9% accuracy |
+| [Playwright Test Automation](https://github.com/maxmaxim6/playwright-test-automation) | E2E test framework (Page Object Model, fixtures, data-driven tests) running in Docker and GitHub Actions CI |
+| [Encrypted Traffic Fingerprinting](https://github.com/maxmaxim6/encrypted-traffic-fingerprinting) | Identifying browser, OS and application from encrypted traffic with deep learning — 98.3% accuracy (team of 2) |
+| [Malware Traffic Detection](https://github.com/maxmaxim6/malware-traffic-detection) | Cisco 2021 Challenge — Random Forest detects malware flows with 98.9% accuracy |
+| [AdaBoost from Scratch](https://github.com/maxmaxim6/adaboost-from-scratch) | Boosting algorithm implemented without ML libraries |
 
 ### Tools
 
